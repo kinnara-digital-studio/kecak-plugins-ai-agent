@@ -1,0 +1,84 @@
+[
+  {
+    "title": "AI Agent Tool",
+    "properties": [
+      {
+        "name": "notesFormDefId",
+        "label": "Notes Form ID",
+        "type" : "selectbox",
+        "required" : "true",
+        "options_ajax" : "[CONTEXT_PATH]/web/json/console/app[APP_PATH]/forms/options",
+        "description": "Form ID tabel notes terpisah (contoh: t_notes_table)"
+      },
+      {
+        "name": "field",
+        "label": "Field",
+        "type": "textfield",
+        "required" : "true"
+      },
+      {
+        "name": "apiKey",
+        "label": "API Key",
+        "type": "textfield",
+        "required" : "true"
+      },
+      {
+        "name": "systemPrompt",
+        "label": "System Prompt",
+        "type": "textfield",
+        "required" : "true"
+      },
+      {
+        "name": "userPrompt",
+        "label": "User Prompt",
+        "type": "textarea",
+        "required" : "true"
+      },
+      {
+        "name": "model",
+        "label": "Model",
+        "type": "selectbox",
+        "options": [
+          {
+            "value": "gemini-2.5-flash",
+            "label": "Gemini 2.5 Flash"
+          },
+          {
+            "value": "gemini-3.5-flash",
+            "label": "Gemini 3.5 Flash"
+          }
+        ],
+        "required": "true"
+      },
+      {
+        "name" : "thinkingMode",
+        "label" : "Thinking Mode",
+        "description" : "Model will think for a longer use deep thinking",
+        "type" : "selectbox",
+        "value":"",
+        "options": [
+          {
+            "value": "false",
+            "label": "OFF"
+          },
+          {
+            "value": "true",
+            "label": "AUTO"
+          },
+          {
+            "value": "custom",
+            "label": "Custom"
+          }
+        ]
+      },
+      {
+        "name" : "thinkingBudget",
+        "label" : "Thinking Budget",
+        "type" : "textfield",
+        "required" : "true",
+        "control_field" : "thinkingMode",
+        "control_value" : "custom"
+      }
+    ]
+  }
+]
